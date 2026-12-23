@@ -4,9 +4,6 @@
 
 Kokuri note vos heures d'arrivée, de pause et de départ quand vous ouvrez, verrouillez ou fermez votre session Windows. **Plus de tableau Excel à tenir, ni d'heure oubliée.**
 
-> [!NOTE]
-> Ce mode d'emploi décrit la version 2.4, en cours d'essai. Dans la 2.3, il n'y a pas encore les congés sur une période, les évolutions de salaire ni la mise à jour automatique.
-
 ## Choisissez votre page
 
 <p align="center">
