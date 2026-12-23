@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/tferrand71/kokuri-app/images/bande-importer.webp" width="100%" alt="Vos heures, où vous voulez : un calendrier en entrée, un CSV en sortie."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/tferrand71/kokuri-app/images/bande-importer.webp" width="100%" alt="Vos heures, où vous voulez : un calendrier en entrée, un tableau Excel en sortie."></p>
 
 Tout se passe dans les <kbd>Archives</kbd>.
 
@@ -6,7 +6,8 @@ Tout se passe dans les <kbd>Archives</kbd>.
 flowchart LR
     I[Emploi du temps .ics] --> K((Kokuri))
     E[Export CSV de Kokuri] --> K
-    K --> T[Fichier CSV pour Excel]
+    K --> T[Tableau Excel]
+    K --> C[Fichier CSV]
 ```
 
 ## Un emploi du temps `.ics`
@@ -25,7 +26,19 @@ Le même bouton relit un export de Kokuri, par exemple après un changement de P
 
 ## Exporter
 
-Choisissez un mois ou « Tous », puis cliquez sur <kbd>Exporter CSV</kbd>. Le fichier s'ouvre dans Excel ou un autre tableur, et se termine par les totaux.
+Choisissez un mois ou « Tous », cliquez sur <kbd>Exporter ▾</kbd>, puis choisissez le format.
+
+| Format | Pour quoi faire |
+|---|---|
+| **Tableau Excel** | Lire, imprimer ou transmettre vos heures |
+| **Fichier CSV** | Les réimporter dans Kokuri, par exemple sur un autre PC |
+
+Le tableau Excel contient une feuille par mois : chiffres clés, une ligne par jour, totaux par semaine et du mois. Les oublis de pointage sont signalés. Avec « Tous », une synthèse et un graphique s'ajoutent en première feuille.
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/tferrand71/kokuri-app/images/excel.png" width="85%" alt="Export Excel d'un mois : chiffres clés, une ligne par jour, totaux par semaine et du mois"></p>
+
+> [!TIP]
+> Chaque mois s'imprime sur une seule page A4, dans la couleur d'accent choisie dans vos réglages.
 
 ---
 

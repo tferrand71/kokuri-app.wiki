@@ -84,7 +84,7 @@ Chaque PC garde ses propres pointages. Kokuri ne les synchronise pas.
 
 Vous n'avez plus à y penser : Kokuri pointe tout seul, même les jours où vous auriez oublié de remplir votre tableau.
 
-Il ne reprend pas un tableau existant, mais vous pouvez ajouter vos anciennes journées à la main dans les Archives, et tout exporter en CSV pour Excel.
+Il ne reprend pas un tableau existant, mais vous pouvez ajouter vos anciennes journées à la main dans les Archives, et tout exporter dans un tableau Excel.
 
 </details>
 
