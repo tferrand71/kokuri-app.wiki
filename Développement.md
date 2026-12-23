@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/tferrand71/kokuri-app/images/bande-developpement.webp" width="100%" alt="Sous le capot : du Python, un installateur, et pas de secret."></p>
+
 Le code source est dans le dossier [`code`](https://github.com/tferrand71/kokuri-app/tree/main/code), sous licence GPL-3.0.
 
 ```powershell

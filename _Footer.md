@@ -1,0 +1,1 @@
+<p align="center"><sub>Kokuri est un logiciel libre et gratuit, sous licence <a href="https://github.com/tferrand71/kokuri-app/blob/main/LICENSE">GPL-3.0</a> · <a href="https://kokuri.tobias-ferrand.fr/">kokuri.tobias-ferrand.fr</a> · Captures réalisées avec des données fictives</sub></p>
